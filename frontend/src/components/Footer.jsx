@@ -32,11 +32,12 @@ const Footer = () => {
             <a href="/" className="flex items-center gap-3 mb-6">
               <Scissors className="w-7 h-7 text-white" />
               <span className="text-white text-xl font-bold tracking-[0.2em] uppercase">
-                STUDIO
+                THE BARBER SHOP 114
               </span>
             </a>
             <p className="text-gray-500 text-sm leading-relaxed mb-6">
-              Where artistry meets precision. Defining style since 2010.
+              Where artistry meets precision. Defining style since 2010.<br />
+              <span className="text-white mt-2 block">WhatsApp: 9669932228</span>
             </p>
             <div className="flex items-center gap-4">
               <a

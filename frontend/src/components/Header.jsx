@@ -20,9 +20,8 @@ const Header = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: 'easeOut' }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-black/95 backdrop-blur-sm' : 'bg-transparent'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-black/95 backdrop-blur-sm' : 'bg-transparent'
+        }`}
     >
       <div className="max-w-[1400px] mx-auto px-6 md:px-12">
         <div className="flex items-center justify-between h-20">
@@ -30,7 +29,7 @@ const Header = () => {
           <a href="/" className="flex items-center gap-3 group">
             <Scissors className="w-7 h-7 text-white transition-transform duration-300 group-hover:rotate-45" />
             <span className="text-white text-xl font-bold tracking-[0.2em] uppercase">
-              STUDIO
+              THE BARBER SHOP 114
             </span>
           </a>
 
@@ -49,7 +48,9 @@ const Header = () => {
 
           {/* Book Button - Desktop */}
           <a
-            href="#book"
+            href="https://wa.me/919669932228"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden md:block bg-white text-black px-6 py-3 text-sm font-bold tracking-[0.1em] uppercase hover:bg-gray-200 transition-colors duration-300"
           >
             BOOK NOW

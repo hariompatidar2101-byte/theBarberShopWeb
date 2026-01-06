@@ -32,7 +32,7 @@ const HeroSection = () => {
           >
             Premium Hair Studio
           </motion.p>
-          
+
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -60,7 +60,9 @@ const HeroSection = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <a
-              href="#book"
+              href="https://wa.me/919669932228"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-white text-black px-10 py-4 text-sm font-bold tracking-[0.15em] uppercase hover:bg-gray-100 transition-all duration-300 border-2 border-white"
             >
               BOOK APPOINTMENT
