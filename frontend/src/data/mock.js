@@ -135,19 +135,22 @@ export const testimonialsData = [
     id: 1,
     quote: "The most incredible transformation I've ever experienced. The attention to detail is unmatched.",
     name: "PRIYA SHARMA",
-    service: "Balayage Expert"
+    service: "Balayage Expert",
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200"
   },
   {
     id: 2,
     quote: "They truly understand the art of hair. Left feeling like a completely new person.",
     name: "ANANYA PATEL",
-    service: "Creative Cut"
+    service: "Creative Cut",
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200"
   },
   {
     id: 3,
     quote: "World-class service with an eye for what suits you best. Absolutely recommend.",
     name: "MEERA KAPOOR",
-    service: "Global Colour"
+    service: "Global Colour",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200"
   }
 ];
 
